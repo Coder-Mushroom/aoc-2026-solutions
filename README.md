@@ -2,7 +2,7 @@
 
 Repo for my solutions of the AoC 2026 puzzles!
 
-I'm no C expert, so expect some questionable code. The idea is to have fun, and learn things along the way!
+I'm no C expert, so expect some questionable code. The goal is to have fun, and learn things along the way!
 
 It should go without saying, but all the code in this repo is AI:0 in the [0rwx AI usage framework](https://0rwx.com/), so no use of AI/LLMs for any reason.
 
